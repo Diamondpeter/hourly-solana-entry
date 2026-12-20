@@ -4,7 +4,7 @@
 import { BPS, runBars, type BarsState, type BuyInput, type OrderInput } from './vendor/makefun-bars.ts';
 
 const REBALANCE = 4;
-const HOLD = 3;
+const HOLD = 2;
 const STOP = -0.08;
 const hist = new Map<string, number[]>();
 const entryPx = new Map<string, number>();
